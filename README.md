@@ -1,5 +1,7 @@
 # wraith — Mech Royale bot
 
+**Result: #48 of 410 teams in the Builders Buildathon Mech Royale track (top 12%).**
+
 Survival-first mech AI for the Builders Buildathon Mech Royale track (protocol mechfight/1).
 
 - `bot.py` — entry point; runs the v9 brain (set `WRAITH_BRAIN=v7` for the previous decision loop)
